@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Pokemon Stat Picker Game</title>
+	<link rel="stylesheet" href="ian.css">
+</head>
+<body>
+	<div id="game-container" class="row-layout">
+		<div id="main-content" class="main-large">
+			<h1>Pokemon Stat Picker</h1>
+			<div id="mode-select-wrap" style="margin-bottom:18px;">
+				<label for="mode-select" style="color:#ffd700;margin-right:8px;font-weight:600;">Game Mode:</label>
+				<select id="mode-select">
+					<option value="any">Any</option>
+					<option value="gen1">Gen 1 (Kanto)</option>
+					<option value="gen2">Gen 2 (Johto)</option>
+					<option value="gen3">Gen 3 (Hoenn)</option>
+					<option value="gen4">Gen 4 (Sinnoh)</option>
+					<option value="gen5">Gen 5 (Unova)</option>
+					<option value="gen6">Gen 6 (Kalos)</option>
+					<option value="gen7">Gen 7 (Alola)</option>
+					<option value="gen8">Gen 8 (Galar/National)</option>
+					<option value="only-mega">Only Mega Evolutions</option>
+				</select>
+			</div>
+
+			<div id="pokemon-info">
+				<img id="pokemon-img" src="" alt="Pokemon" style="display:none;max-width:200px;">
+				<h2 id="pokemon-name"></h2>
+				<ul id="stat-list"></ul>
+			</div>
+			<div id="score-board">Total Score: <span id="score">0</span></div>
+			<button id="next-btn" style="display:none;">Next Pokemon</button>
+			<button id="play-again-btn" style="display:none;">Play Again</button>
+			<div id="leaderboard" style="display:none;"></div>
+		</div>
+		<div id="summary-list" class="side-summary"></div>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
